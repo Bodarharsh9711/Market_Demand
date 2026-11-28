@@ -62,7 +62,6 @@ export const CalculatorPage: React.FC<CalculatorPageProps> = ({ onNavigate }) =>
           </div>
         </div>
       </div>
-
     </div>
   );
 };
